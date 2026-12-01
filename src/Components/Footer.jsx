@@ -1,59 +1,131 @@
-import React from 'react'
-import { FaFacebook } from "react-icons/fa";
-import { FaTwitter } from "react-icons/fa";
-import { FaWhatsapp } from "react-icons/fa";
-import { FaInstagram } from "react-icons/fa";
+import { useState } from "react";
+import { FaFacebook, FaInstagram, FaPinterest, FaWhatsapp } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 import { IoCall } from "react-icons/io5";
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faTruckFast } from '@fortawesome/free-solid-svg-icons';
-
-
+import { Link } from "react-router-dom";
+import Swal from "sweetalert2";
+import BrandLogo from "./BrandLogo";
 
 function Footer() {
+  const [email, setEmail] = useState("");
+
+  const handleSubscribe = (e) => {
+    e.preventDefault();
+    if (!email.trim()) return;
+    Swal.fire({
+      title: "Welcome to Drsxx Atelier!",
+      text: `Lookbook & seasonal drops will be sent to ${email}.`,
+      icon: "success",
+      timer: 2000,
+      showConfirmButton: false,
+    });
+    setEmail("");
+  };
+
   return (
-    <div className='container-fluid bg-primary text-light p-5'>
-   <div className="row">
-   <div className='col-lg-4'>
-    <div className="d-flex align-items-center gap-2 mb-4">
-            <h4 className="mb-0"> <FontAwesomeIcon icon={faTruckFast} className='me-2'/>DailyCart</h4>
+    <footer
+      className="container-fluid p-5 mt-auto border-top"
+      style={{
+        background: "rgba(255, 252, 249, 0.96)",
+        borderColor: "rgba(183, 110, 121, 0.22)",
+        color: "#1f1b18",
+      }}
+    >
+      <div className="container">
+        <div className="row gy-4">
+          <div className="col-lg-4">
+            <div className="mb-3">
+              <BrandLogo size={38} />
+            </div>
+            <p className="text-muted-cocoa small lh-lg mb-0">
+              Curated couture, bridal ensembles, and effortless resort wear. Save favorites to your
+              wishlist, book private styling &amp; fitting appointments, and shop online.
+            </p>
           </div>
-    <p>Designed and built with all the love in the world by the Luminar team with the help of our contributors.</p>
-    <p>Code licensed Luminar.docs CC BY 3.0.</p>
-    <p>Currently v5.3.2</p>
-   </div>
-   <div className='col-lg-2'>
-    <h4 className='mb-4'>Links</h4>
-    <p className='mb-0'>Home</p>
-    <p className='mb-0'>Wishlist</p>
-    <p className='mb-0'>Cart</p>
-   </div>
-   <div className='col-lg-3'>
-    <h4 className='mb-4'>Guides</h4>
-    <p className='mb-0'>React</p>
-    <p className='mb-0'>React Bootstrap</p>
-    <p>React Router</p>
-   </div>
-   <div className='col-lg-3'>
-    <h4 className='mb-4'>Contact Us</h4>
-    <div className='d-flex w-75 mb-3'>
-      <input type="email" placeholder='Email Here' className='form-control rounded' style={{ backgroundColor: 'white' }}/>
-      <span className='ms-2'>→</span>
-    </div>
-    <div className='d-flex gap-2'>
-      <FaFacebook />
-      <FaTwitter />
-      <FaWhatsapp />
-      <FaInstagram />
-      <MdEmail />
-      <IoCall />
-    </div>
-   </div>
-   </div>
-   <h4 className='text-center mt-2'>Copyright &copy; August 2025 Batch,Daily Cart. Built with React Redux.</h4>
-   </div>
-    
-  )
+
+          <div className="col-lg-2 col-6">
+            <h6
+              className="mb-3 fw-bold text-rosegold text-uppercase"
+              style={{ letterSpacing: "0.08em" }}
+            >
+              Boutique
+            </h6>
+            <p className="mb-2">
+              <Link to="/" className="text-muted-cocoa text-decoration-none footer-link small">
+                Collection
+              </Link>
+            </p>
+            <p className="mb-2">
+              <Link to="/wishlist" className="text-muted-cocoa text-decoration-none footer-link small">
+                My Wishlist
+              </Link>
+            </p>
+            <p className="mb-2">
+              <Link to="/cart" className="text-muted-cocoa text-decoration-none footer-link small">
+                Shopping Bag
+              </Link>
+            </p>
+            <p className="mb-0">
+              <Link
+                to="/appointments"
+                className="text-muted-cocoa text-decoration-none footer-link small"
+              >
+                Fitting Appointments
+              </Link>
+            </p>
+          </div>
+
+          <div className="col-lg-3 col-6">
+            <h6
+              className="mb-3 fw-bold text-rosegold text-uppercase"
+              style={{ letterSpacing: "0.08em" }}
+            >
+              Atelier Hours
+            </h6>
+            <p className="mb-2 text-muted-cocoa small">Mon - Fri: 10:30 AM - 8:30 PM</p>
+            <p className="mb-2 text-muted-cocoa small">Saturday: 10:30 AM - 9:00 PM</p>
+            <p className="mb-0 text-muted-cocoa small">Sunday: Private Bridal Fittings</p>
+          </div>
+
+          <div className="col-lg-3">
+            <h6
+              className="mb-3 fw-bold text-rosegold text-uppercase"
+              style={{ letterSpacing: "0.08em" }}
+            >
+              Lookbook Club
+            </h6>
+            <form onSubmit={handleSubscribe} className="d-flex mb-3 gap-2">
+              <input
+                type="email"
+                required
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="Email for seasonal drops"
+                className="form-control form-control-sm bg-white"
+                style={{ borderColor: "rgba(183, 110, 121, 0.35)" }}
+              />
+              <button type="submit" className="btn btn-rosegold btn-sm px-3">
+                Join
+              </button>
+            </form>
+            <div className="d-flex gap-3 fs-5 text-muted-cocoa">
+              <FaInstagram className="footer-icon" />
+              <FaPinterest className="footer-icon" />
+              <FaWhatsapp className="footer-icon" />
+              <FaFacebook className="footer-icon" />
+              <MdEmail className="footer-icon" />
+              <IoCall className="footer-icon" />
+            </div>
+          </div>
+        </div>
+        <hr className="my-4" style={{ borderColor: "rgba(183, 110, 121, 0.2)" }} />
+        <p className="text-center text-muted-cocoa small mb-0">
+          Copyright &copy; {new Date().getFullYear()} Drsxx Boutique. Built with React, Redux
+          Toolkit &amp; JSON Server.
+        </p>
+      </div>
+    </footer>
+  );
 }
 
-export default Footer
+export default Footer;

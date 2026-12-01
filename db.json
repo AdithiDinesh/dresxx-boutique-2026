@@ -1,0 +1,364 @@
+{
+  "dresses": [
+    {
+      "id": "1",
+      "title": "Aurelia Silk Satin Slip Gown",
+      "brand": "Drsxx Atelier",
+      "year": 2026,
+      "price": 18500,
+      "category": "Evening Gowns",
+      "fabric": "Silk",
+      "fit": "Bias-Cut Drape",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Dry Clean Only",
+      "color": "Champagne Rose",
+      "colorHex": "#d8a7b1",
+      "thumbnail": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+      "description": "Fluid bias-cut 100% mulberry silk slip gown with delicate cowl neckline, adjustable spaghetti straps, and a subtle floor-grazing train.",
+      "reviews": [
+        {
+          "reviewerName": "Ananya Verma",
+          "rating": 5,
+          "comment": "The silk drapes like liquid gold—wore it to my sister's engagement dinner."
+        },
+        {
+          "reviewerName": "Meera Krishnan",
+          "rating": 5,
+          "comment": "True to size and the rose champagne shade looks effortless in evening light."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Zari Embroidered Chanderi Anarkali",
+      "brand": "Noor by Drsxx",
+      "year": 2026,
+      "price": 24900,
+      "category": "Ethnic & Bridal",
+      "fabric": "Silk",
+      "fit": "Flared A-Line",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Dry Clean Only",
+      "color": "Ivory & Antique Gold",
+      "colorHex": "#e8dcc8",
+      "thumbnail": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+      "description": "Handloom Chanderi silk Anarkali with fine antique zari border, scalloped organza dupatta, and breathable mulmul lining.",
+      "reviews": [
+        {
+          "reviewerName": "Kavya Nair",
+          "rating": 5,
+          "comment": "Lightweight enough for a full sangeet night while looking regal."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Velvet Noir Off-Shoulder Midi",
+      "brand": "Drsxx Atelier",
+      "year": 2026,
+      "price": 14200,
+      "category": "Cocktail",
+      "fabric": "Velvet",
+      "fit": "Sculpted Bodycon",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Dry Clean Only",
+      "color": "Midnight Plum",
+      "colorHex": "#3b1f2b",
+      "thumbnail": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+      "description": "Plush stretch-silk velvet cocktail midi featuring a structured sweetheart bodice, draped sleeves, and a refined back slit.",
+      "reviews": [
+        {
+          "reviewerName": "Rhea Kapoor",
+          "rating": 5,
+          "comment": "Super flattering neckline and the velvet feels luxe without being heavy."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Provence Tiered Linen Sundress",
+      "brand": "Drsxx Resort",
+      "year": 2026,
+      "price": 8400,
+      "category": "Summer Linen",
+      "fabric": "Organic Linen",
+      "fit": "Relaxed Fit",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Gentle Cold Wash",
+      "color": "Warm Terracotta",
+      "colorHex": "#c97b63",
+      "thumbnail": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=80",
+      "description": "Breathable European flax linen sundress with smocked bodice, deep side pockets, and airy tiered skirt for coastal getaways.",
+      "reviews": [
+        {
+          "reviewerName": "Tara Deshmukh",
+          "rating": 5,
+          "comment": "Pockets + breathable linen! My go-to brunch dress this season."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Celeste Pleated Chiffon Maxi",
+      "brand": "Drsxx Atelier",
+      "year": 2026,
+      "price": 16800,
+      "category": "Evening Gowns",
+      "fabric": "Chiffon",
+      "fit": "Flowy Empire",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Dry Clean Only",
+      "color": "Dusty Rose",
+      "colorHex": "#c07a84",
+      "thumbnail": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=900&q=80",
+      "description": "Sunburst-pleated silk chiffon maxi gown with keyhole halter neck, cinched waist sash, and ethereal movement.",
+      "reviews": []
+    },
+    {
+      "id": "6",
+      "title": "Sienna Tailored Blazer Co-ord",
+      "brand": "Drsxx Studio",
+      "year": 2026,
+      "price": 12900,
+      "category": "Co-ord Sets",
+      "fabric": "Organic Linen",
+      "fit": "Tailored Straight",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Steam & Dry Clean",
+      "color": "Oatmeal Ivory",
+      "colorHex": "#e6dfd5",
+      "thumbnail": "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&q=80",
+      "description": "Sharp single-breasted linen-blend blazer paired with high-waisted pleated wide-leg trousers for effortless gallery-to-dinner styling.",
+      "reviews": [
+        {
+          "reviewerName": "Nandini Rao",
+          "rating": 5,
+          "comment": "Impeccable tailoring—no alterations needed at all."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Maharani Velvet Lehenga Set",
+      "brand": "Noor by Drsxx",
+      "year": 2026,
+      "price": 42500,
+      "category": "Ethnic & Bridal",
+      "fabric": "Velvet",
+      "fit": "Royal Flared",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Dry Clean Only",
+      "color": "Crimson Wine",
+      "colorHex": "#7f1d1d",
+      "thumbnail": "/images/maharani-lehenga.jpg",
+      "description": "Heirloom micro-velvet bridal lehenga with hand-worked zardozi motifs, embroidered blouse, and double-layered tulle dupatta.",
+      "reviews": [
+        {
+          "reviewerName": "Ishita Malhotra",
+          "rating": 5,
+          "comment": "Booked a private fitting at Drsxx and they customized the blouse fit to perfection."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Luna Draped Georgette Cocktail Dress",
+      "brand": "Drsxx Studio",
+      "year": 2026,
+      "price": 11600,
+      "category": "Cocktail",
+      "fabric": "Georgette",
+      "fit": "Ruched Wrap",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Dry Clean Only",
+      "color": "Sage Olive",
+      "colorHex": "#7c8c74",
+      "thumbnail": "https://images.unsplash.com/photo-1550639525-c97d455acf70?auto=format&fit=crop&w=900&q=80",
+      "description": "Asymmetric ruched georgette wrap dress with bishop sleeves and fluid tulip hem, designed for cocktail receptions.",
+      "reviews": []
+    },
+    {
+      "id": "9",
+      "title": "Amalfi Wrap Linen Midi",
+      "brand": "Drsxx Resort",
+      "year": 2026,
+      "price": 7800,
+      "category": "Summer Linen",
+      "fabric": "Organic Linen",
+      "fit": "Adjustable Wrap",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Gentle Cold Wash",
+      "color": "Sunlit Butter",
+      "colorHex": "#e7d39f",
+      "thumbnail": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80",
+      "description": "Classic wrap-silhouette midi in stonewashed organic linen with flutter sleeves and coconut-shell tie detail.",
+      "reviews": [
+        {
+          "reviewerName": "Sanya Mirza",
+          "rating": 4,
+          "comment": "Softened beautifully after the first wash and very flattering at the waist."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Seraphina Sequined Tulle Gown",
+      "brand": "Drsxx Atelier",
+      "year": 2026,
+      "price": 29500,
+      "category": "Evening Gowns",
+      "fabric": "Chiffon",
+      "fit": "A-Line Ballgown",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Specialist Dry Clean",
+      "color": "Pearl Blush",
+      "colorHex": "#ebd4d8",
+      "thumbnail": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+      "description": "Hand-embellished pearl and micro-sequin bodice flowing into layered French chiffon and soft tulle.",
+      "reviews": []
+    },
+    {
+      "id": "11",
+      "title": "Riva Silk Satin Co-ord Set",
+      "brand": "Drsxx Studio",
+      "year": 2026,
+      "price": 13500,
+      "category": "Co-ord Sets",
+      "fabric": "Silk",
+      "fit": "Relaxed Drape",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Dry Clean Only",
+      "color": "Rosewood",
+      "colorHex": "#9f5f6a",
+      "thumbnail": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80",
+      "description": "Lustrous kimono-sleeve silk wrap top paired with fluid bias-cut palazzo trousers in deep rosewood.",
+      "reviews": []
+    },
+    {
+      "id": "12",
+      "title": "Zoya Embroidered Georgette Saree Gown",
+      "brand": "Noor by Drsxx",
+      "year": 2026,
+      "price": 21400,
+      "category": "Ethnic & Bridal",
+      "fabric": "Georgette",
+      "fit": "Pre-Draped Silhouette",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Dry Clean Only",
+      "color": "Blush Mauve",
+      "colorHex": "#c89fa8",
+      "thumbnail": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+      "description": "Effortless pre-draped saree gown in sheer viscose georgette with tonal resham embroidery and structured waist belt.",
+      "reviews": [
+        {
+          "reviewerName": "Diya Sengupta",
+          "rating": 5,
+          "comment": "Took 30 seconds to slip into and stayed draped all evening!"
+        }
+      ]
+    }
+  ],
+  "wishlist": [
+    {
+      "title": "Zari Embroidered Chanderi Anarkali",
+      "brand": "Noor by Drsxx",
+      "year": 2026,
+      "price": 24900,
+      "category": "Ethnic & Bridal",
+      "fabric": "Silk",
+      "fit": "Flared A-Line",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Dry Clean Only",
+      "color": "Ivory & Antique Gold",
+      "colorHex": "#e8dcc8",
+      "thumbnail": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80",
+      "description": "Handloom Chanderi silk Anarkali with fine antique zari border, scalloped organza dupatta, and breathable mulmul lining.",
+      "reviews": [
+        {
+          "reviewerName": "Kavya Nair",
+          "rating": 5,
+          "comment": "Lightweight enough for a full sangeet night while looking regal."
+        }
+      ],
+      "dressId": "2",
+      "id": "QTzldMLCmfY"
+    }
+  ],
+  "bag": [],
+  "appointments": [],
+  "orders": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
