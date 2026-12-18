@@ -200,29 +200,6 @@
       ]
     },
     {
-      "id": "8",
-      "title": "Luna Draped Georgette Cocktail Dress",
-      "brand": "Drsxx Studio",
-      "year": 2026,
-      "price": 11600,
-      "category": "Cocktail",
-      "fabric": "Georgette",
-      "fit": "Ruched Wrap",
-      "sizes": [
-        "XS",
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
-      "care": "Dry Clean Only",
-      "color": "Sage Olive",
-      "colorHex": "#7c8c74",
-      "thumbnail": "https://images.unsplash.com/photo-1550639525-c97d455acf70?auto=format&fit=crop&w=900&q=80",
-      "description": "Asymmetric ruched georgette wrap dress with bishop sleeves and fluid tulip hem, designed for cocktail receptions.",
-      "reviews": []
-    },
-    {
       "id": "9",
       "title": "Amalfi Wrap Linen Midi",
       "brand": "Drsxx Resort",
@@ -355,10 +332,52 @@
       ],
       "dressId": "2",
       "id": "QTzldMLCmfY"
+    },
+    {
+      "title": "Seraphina Sequined Tulle Gown",
+      "brand": "Drsxx Atelier",
+      "year": 2026,
+      "price": 29500,
+      "category": "Evening Gowns",
+      "fabric": "Chiffon",
+      "fit": "A-Line Ballgown",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Specialist Dry Clean",
+      "color": "Pearl Blush",
+      "colorHex": "#ebd4d8",
+      "thumbnail": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+      "description": "Hand-embellished pearl and micro-sequin bodice flowing into layered French chiffon and soft tulle.",
+      "reviews": [],
+      "dressId": "10",
+      "id": "4DnqulAUa6U"
     }
   ],
   "bag": [],
   "appointments": [],
-  "orders": [],
+  "orders": [
+    {
+      "buyerName": "adithi",
+      "buyerEmail": "adithidinesh9645@gmail.com",
+      "items": [
+        {
+          "id": "2",
+          "title": "Zari Embroidered Chanderi Anarkali",
+          "selectedSize": "M",
+          "quantity": 1,
+          "totalPrice": 24900
+        }
+      ],
+      "totalAmount": 24900,
+      "discountAmount": 0,
+      "status": "Cancelled",
+      "bookedAt": "2026-12-01T13:12:08.043Z",
+      "id": "c5wmp5YRUdE"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

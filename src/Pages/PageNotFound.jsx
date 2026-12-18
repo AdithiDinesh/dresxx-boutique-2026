@@ -1,28 +1,25 @@
 import { Link } from "react-router-dom";
+import { Card, Container } from "react-bootstrap";
 import Header from "../Components/Header";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faGem } from "@fortawesome/free-solid-svg-icons";
 
 function PageNotFound() {
   return (
     <>
       <Header />
-      <div
-        style={{ minHeight: "80vh" }}
-        className="d-flex justify-content-center align-items-center flex-column text-center px-3 pt-5"
-      >
-        <div className="empty-state-icon mb-4">
-          <FontAwesomeIcon icon={faGem} />
-        </div>
-        <h1 className="luxury-heading fw-bold mb-2">404 &mdash; Page Not Found</h1>
-        <p className="text-muted-cocoa mb-4" style={{ maxWidth: "420px" }}>
-          The piece or page you are looking for is no longer on this rack. Let&apos;s take you back
-          to the Drsxx Boutique collection.
-        </p>
-        <Link to="/" className="btn btn-rosegold px-4 py-2">
-          Back to Collection
-        </Link>
-      </div>
+      <Container className="py-5 text-center">
+        <Card className="border-0 shadow-sm mx-auto p-4" style={{ maxWidth: "460px" }}>
+          <Card.Body>
+            <h1 className="display-6 fw-bold mb-2">404</h1>
+            <h2 className="h5 mb-2">Page Not Found</h2>
+            <p className="text-muted mb-4">
+              The page you are looking for does not exist or has been moved.
+            </p>
+            <Link to="/" className="btn btn-primary">
+              Back to Properties
+            </Link>
+          </Card.Body>
+        </Card>
+      </Container>
     </>
   );
 }
